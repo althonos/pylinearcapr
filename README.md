@@ -22,7 +22,11 @@
 ## 🗺️ Overview
 
 [LinearCapR](https://github.com/hoget157/LinearCapR) is a fast method by
-Otagaki _et al._ [\[1\]](#ref1) for linear-time computation of per-nucleotide structural-context probabilities of RNA. 
+Otagaki _et al._ [\[1\]](#ref1) for linear-time computation of per-nucleotide 
+structural-context probabilities of RNA. The algorithm builds on the stochastic
+context-free grammar method CapR[\[2\]](#ref2) by implementing beam-searched-based
+linearization to maintain a linear time complexity without imposing a base-pair
+span limit which would discard long-range base-pairing interactions.
 
 PyLinearCapR is a Python module that provides bindings to LinearCapR `v1.0`
 using [Cython](https://cython.org/). It implements a user-friendly, Pythonic
@@ -161,7 +165,5 @@ the [Human-Centered Health AI](https://idiap.ch/en/research/groups/human-centere
 
 ## 📚 References
 
-- <a id="ref1">\[1\]</a> Takumi Otagaki, Hiroaki Hosokawa, Tsukasa Fukunaga, Junichi Iwakiri, Goro Terai, Kiyoshi Asai, LinearCapR: linear-time computation of per-nucleotide structural-context probabilities of RNA without base-pair span limits, _Bioinformatics_, Volume 42, Issue 6, June 2026, btag295, [doi:10.1093/bioinformatics/btag295](https://doi.org/10.1093/bioinformatics/btag295).
-
-
-
+- <a id="ref1">\[1\]</a> Takumi Otagaki, Hiroaki Hosokawa, Tsukasa Fukunaga, Junichi Iwakiri, Goro Terai, Kiyoshi Asai. LinearCapR: linear-time computation of per-nucleotide structural-context probabilities of RNA without base-pair span limits, _Bioinformatics_, 2026 Jun 15;42(6):btag295. [doi:10.1093/bioinformatics/btag295](https://doi.org/10.1093/bioinformatics/btag295).
+- <a id="ref2">\[2\]</a> Tsukasa Fukunaga, Haruka Ozaki, Goro Terai, Kiyoshi Asai, Wataru Iwasaki, Hisanori Kiryu. CapR: revealing structural specificities of RNA-binding protein target recognition using CLIP-seq data. _Genome Biol._ 2014 Jan 21;15(1):R16. [doi:10.1186/gb-2014-15-1-r16](https://doi.org/10.1186/gb-2014-15-1-r16)
