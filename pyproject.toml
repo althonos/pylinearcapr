@@ -4,7 +4,7 @@ build-backend = "scikit_build_core.build"
 
 [project]
 name = "pylinearcapr"
-version = "0.0.1"
+version = "0.1.0"
 description = "Cython bindings and Python interface to LinearCapR, a fast method to compute structural-context probabilities for RNA nucleotides."
 readme = "README.md"
 requires-python = ">=3.8"
@@ -15,7 +15,7 @@ authors = [
 ]
 keywords = ["bioinformatics", "sequence", "structure", "RNA"]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
     "Operating System :: OS Independent",
@@ -83,19 +83,9 @@ if.env.MOLD = true
 cmake.define.CMAKE_LINKER_TYPE = "mold"
 
 [tool.cibuildwheel]
-before-build = "pip install scikit-build-core cython"
-build-frontend = { name = "pip", args = ["--no-build-isolation"] }
 build-verbosity = 1
-free-threaded-support = false
 test-command = "python -m unittest pylinearcapr.tests -v"
 test-extras = ["test"]
-
-[tool.cibuildwheel.linux]
-manylinux-x86_64-image = "quay.io/pypa/manylinux_2_34_x86_64"
-manylinux-i686-image = "quay.io/pypa/manylinux_2_34_i686"
-manylinux-aarch64-image = "quay.io/pypa/manylinux_2_34_aarch64"
-manylinux-ppc64le-image = "quay.io/pypa/manylinux_2_34_ppc64le"
-manylinux-s390x-image = "quay.io/pypa/manylinux_2_34_s390x"
 
 [tool.coverage.run]
 plugins = ["Cython.Coverage"]
