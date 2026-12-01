@@ -1,3 +1,16 @@
+# coding: utf-8
+# cython: language_level=3
+"""Bindings to PyLinearCapR, a method to compute structural context of RNA.
+
+References:
+    - Takumi Otagaki, Hiroaki Hosokawa, Tsukasa Fukunaga, Junichi Iwakiri, 
+      Goro Terai, Kiyoshi Asai. "LinearCapR: linear-time computation of 
+      per-nucleotide structural-context probabilities of RNA without 
+      base-pair span limits". *Bioinformatics*, 2026 Jun 15;42(6):btag295. 
+      :doi:`10.1093/bioinformatics/btag295`.
+
+"""
+
 from cpython cimport Py_buffer
 from cpython.memoryview cimport PyMemoryView_FromMemory
 from cpython.buffer cimport PyBUF_FORMAT, PyBUF_READ
@@ -164,6 +177,10 @@ cdef class Profile:
             matrix which stores the probabilities for the six local
             structural contexts predicted by LinearCapR (:math:`S`,
             :math:`H`, :math:`B`, :math:`I`, :math:`M`, :math:`E`).
+
+    Hint:
+        Use `~pylinearcapr.Context` to index the rows of ``matrix``
+        for better code legibility.
 
     """
     cdef readonly Float         free_energy
