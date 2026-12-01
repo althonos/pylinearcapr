@@ -37,12 +37,12 @@ classifiers = [
 
 [project.urls]
 "Homepage" = "https://github.com/althonos/pylinearcapr/"
-# "Documentation" = "https://pylinearcapr.readthedocs.io/en/stable/"
+"Documentation" = "https://pylinearcapr.readthedocs.io/en/stable/"
 "Bug Tracker" = "https://github.com/althonos/pylinearcapr/issues"
-# "Changelog" = "https://github.com/althonos/pylinearcapr/blob/master/CHANGELOG.md"
+"Changelog" = "https://github.com/althonos/pylinearcapr/blob/master/CHANGELOG.md"
 # "Coverage" = "https://codecov.io/gh/althonos/pylinearcapr/"
 "Builds" = "https://github.com/althonos/pylinearcapr/actions"
-# "PyPI" = "https://pypi.org/project/pylinearcapr"
+"PyPI" = "https://pypi.org/project/pylinearcapr"
 
 [project.optional-dependencies]
 test = ["importlib-resources ; python_version < '3.9'"]
