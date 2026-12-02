@@ -137,7 +137,7 @@ License
 
 This library is provided under the `MIT License <https://choosealicense.com/licenses/mit/>`_.
 
-LinearCapR is developed by `Takumi Otagaki <https://github.com/hoget157/>`_
+LinearCapR is developed by `Takumi Otagaki <https://github.com/TakumiOtagaki>`_
 and is distributed under the terms of the MIT license as well.
 
 *This project is in no way not affiliated, sponsored, or otherwise endorsed by

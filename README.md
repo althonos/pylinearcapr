@@ -152,12 +152,12 @@ in the [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) format.
 ## ⚖️ License
 
 This library is provided under the [MIT License](https://choosealicense.com/licenses/mit/). 
-CD-HIT is developed by [Takumi Otagaki](https://github.com/hoget157)
+CD-HIT is developed by [Takumi Otagaki](https://github.com/TakumiOtagaki)
 and is distributed under the terms of the [MIT License](https://choosealicense.com/licenses/mit/) as well. 
 See `vendor/LinearCapR/LICENSE` for more information.
 
 *This project is in no way not affiliated, sponsored, or otherwise endorsed
-by the [LinearCapR authors](https://github.com/hoget157). It was developed
+by the [LinearCapR authors](https://github.com/TakumiOtagaki). It was developed
 by [Martin Larralde](https://github.com/althonos/) during his post-doctoral 
 project at the [Idiap Research Institute](https://idiap.ch/en) in
 the [Human-Centered Health AI](https://idiap.ch/en/research/groups/human-centered-health-ai) group.*
