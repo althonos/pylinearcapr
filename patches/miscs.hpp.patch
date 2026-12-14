@@ -1,0 +1,13 @@
+diff --git a/miscs.hpp b/miscs.hpp
+index d837e2d..3d71ef2 100644
+--- a/miscs.hpp
++++ b/miscs.hpp
+@@ -125,7 +125,7 @@ inline Float update_sum(Table &t, const int i, const int j, const Float score){
+ 	} else {
+ 		t[j].insert(item, std::make_pair(i, score));
+ 		return score;
+-	}
++        }
+ }
+ 
+ 

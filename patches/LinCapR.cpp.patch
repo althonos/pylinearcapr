@@ -1,0 +1,22 @@
+diff --git a/LinCapR.cpp b/LinCapR.cpp
+index e9cd386..c07b384 100644
+--- a/LinCapR.cpp
++++ b/LinCapR.cpp
+@@ -75,7 +75,7 @@ Float LinCapR::get_energy_ensemble() const{
+ 
+ 
+ // calc structural profile
+-void LinCapR::run(const string &seq){
++void LinCapR::run(string_view seq){
+ 	initialize(seq);
+ 	calc_inside();
+ 	calc_outside();
+@@ -84,7 +84,7 @@ void LinCapR::run(const string &seq){
+ 
+ 
+ // initialize
+-void LinCapR::initialize(const string &seq){
++void LinCapR::initialize(string_view seq){
+ 	this->seq = seq;
+ 
+ 	// integerize sequence

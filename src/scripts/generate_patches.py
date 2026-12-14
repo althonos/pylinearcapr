@@ -9,7 +9,7 @@ RX = re.compile(r"diff --git a/([a-zA-Z0-9_\./]+) b/([a-zA-Z0-9_\./]+)")
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--input", default=pathlib.Path("vendor", "LinearCapR"), type=pathlib.Path)
-parser.add_argument("--base", default="v1.0.4")
+parser.add_argument("--base", default="main")
 parser.add_argument("--head", default="martin-update")
 parser.add_argument("--output", default=pathlib.Path("patches"), type=pathlib.Path)
 args = parser.parse_args()
